@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.chart.*?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox xmlns="http://javafx.com/javafx/23.0.1"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="student.controller.ChartController"
+      spacing="20" alignment="CENTER" style="-fx-padding: 20;">
+
+    <BarChart fx:id="courseBarChart" title="Courses Registered"
+              categoryGap="10" barGap="5">
+        <xAxis>
+            <CategoryAxis label="Student"/>
+        </xAxis>
+        <yAxis>
+            <NumberAxis label="Number of Registered Courses"/>
+        </yAxis>
+    </BarChart>
+
+    <Button text="Back to Dashboard" onAction="#goBack"/>
+</VBox>

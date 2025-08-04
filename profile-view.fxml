@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.VBox?>
+
+<AnchorPane fx:id="profilePane" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="student.controller.ProfileController" prefWidth="400" prefHeight="400">
+
+    <VBox spacing="10" layoutX="50" layoutY="30" prefWidth="300">
+
+        <Label text="Student Profile" style="-fx-font-size: 20px; -fx-font-weight: bold;" />
+
+        <Label text="Name:" />
+        <TextField fx:id="nameField" />
+
+        <Label text="Email:" />
+        <TextField fx:id="emailField" />
+
+        <Label text="Program:" />
+        <TextField fx:id="programField" />
+
+        <Label text="Semester:" />
+        <TextField fx:id="semesterField" />
+
+        <Button text="Save Profile" onAction="#saveProfile" />
+        <Button text="Back to Dashboard" onAction="#goBack" />
+
+    </VBox>
+</AnchorPane>

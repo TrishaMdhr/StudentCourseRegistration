@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox alignment="CENTER" spacing="15" xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="student.controller.DashboardController">
+
+    <Label text="Dashboard" style="-fx-font-size: 24px; -fx-font-weight: bold;" />
+
+    <Button text="View Profile" onAction="#goToProfile" maxWidth="150" />
+    <Button text="Register Courses" onAction="#goToRegisterCourse" maxWidth="150" />
+    <Button text="View Registered Courses" onAction="#goToViewCourses" maxWidth="150" />
+    <Button text="View Course Summary" onAction="#goToChartView" maxWidth="150" />
+    <Button text="Logout" onAction="#logout" maxWidth="150" />
+    <Button text="Exit" onAction="#exitApplication" maxWidth="150" />
+</VBox>
